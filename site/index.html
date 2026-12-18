@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101113"><title>corefoldlabs · Anatomy Atlas · by Mohammed Dala Ali</title>
+<link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./atlas.css">
+<link rel="modulepreload" href="./lib/three.js"><link rel="modulepreload" href="./geometry.js">
+<link rel="stylesheet" href="./brand.css">
+</head>
+<body>
+<header>
+<a href="./" class="brand" aria-label="corefoldlabs · by Mohammed Dala Ali"><img src="./mark.svg" alt="" width=38 height=38><span class="identity" dir="ltr"><strong>corefoldlabs</strong><small>by Mohammed Dala Ali</small></span></a>
+<nav><button class="current" data-label="atlas" data-icon="atlas" id="top"><span data-t="atlas"></span></button><a class="mirror" id="toMirror" href="mirror/" data-icon="mirror"><span data-t="camera"></span></a><a class="quiz" id="toQuiz" href="mirror/?quiz" data-icon="quiz"><span data-t="quiz"></span></a></nav>
+<div class="actions"><button id="lang" lang="en">EN</button><button id="theme" data-icon="sun" data-label="theme"></button><button id="about" data-icon="info" data-label="about"></button></div>
+</header>
+<main>
+ <aside id="library"><div class="cap"><h2 data-t="menu"></h2><span class="rule"></span><span class="counter mono">09</span></div><div id="systems"></div></aside>
+ <section id="studio" aria-label="3D">
+  <div id="viewer">
+   <div id="halo"></div><div id="marks"></div>
+   <canvas id="model" aria-label="Interactive anatomy" tabindex="0"></canvas><img id="poster" alt="" hidden>
+   <div id="labels"></div>
+   <div id="divider"><input type="range" id="split" step=".5" min="2" max="98" value="50" data-label="slider"><div class="grip" data-icon="split"></div></div>
+   <div id="loading" aria-live="polite"><div class="bars"></div><span data-t="loading"></span></div>
+   <div id="feedback" role="status" hidden></div>
+   <button id="restore" data-t="whole" hidden></button>
+  </div>
+  <div id="tools" role="toolbar" data-label="controls" dir="ltr">
+   <button id="spin" data-icon="rotate" data-label="play" aria-pressed="false"></button>
+   <button id="reset" data-icon="reset" data-label="home"></button><i></i>
+   <button id="out" data-icon="minus" data-label="zoomOut"></button><button id="scale" class="mono" data-label="home">100%</button><button id="in" data-icon="plus" data-label="zoomIn"></button>
+   <i></i><button id="tags" data-icon="tag" data-label="tags" aria-pressed="true"></button>
+   <button id="dot" data-icon="dots" data-label="dots" aria-pressed="false"></button>
+   <button id="big" data-icon="frame" data-label="expand"></button>
+  </div>
+ </section>
+ <aside id="info">
+  <div class="cap" id="indexLine"><span class="mono" id="plate"></span><span class="rule"></span><button id="more" data-icon="chevron" data-label="more"></button></div>
+  <h1 id="layerTitle"></h1><p id="detail"></p>
+  <div id="options">
+   <div class="row" id="region" data-icon="focus"><select id="view" data-label="view"></select></div>
+   <div class="pair" id="compare" dir="ltr"><div class="row"><select data-label="first" id="left"></select></div><button id="swap" data-label="compareStart" data-icon="swap"></button><div class="row"><select data-label="second" id="right"></select></div></div>
+   <button id="context" hidden aria-pressed="true" data-icon="eye"><span data-t="context"></span></button>
+   <div id="pieces"></div>
+   <button id="back" data-icon="back" hidden><span data-t="whole"></span></button>
+  </div>
+  <a id="camera" href="mirror/" data-icon="mirror"><span data-t="try"></span></a>
+  <div id="finder">
+   <form id="cmd"><button type="submit" data-icon="search" data-label="go"></button><input type="text" id="words" maxlength="100" autocomplete="off" data-label="search" dir="auto"><button id="talk" type="button" data-icon="mic" data-label="voice"></button></form>
+   <div hidden id="results"></div>
+  </div>
+ </aside>
+</main>
+<footer class="discover">
+<div class="moreInfo"><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v5" transform="rotate(0 12 12)"/><path d="M12 2v5" transform="rotate(45 12 12)"/><path d="M12 2v5" transform="rotate(90 12 12)"/><path d="M12 2v5" transform="rotate(135 12 12)"/><path d="M12 2v5" transform="rotate(180 12 12)"/><path d="M12 2v5" transform="rotate(225 12 12)"/><path d="M12 2v5" transform="rotate(270 12 12)"/><path d="M12 2v5" transform="rotate(315 12 12)"/><circle fill="currentColor" stroke="none" cx="12" cy="12" r="2.65"/></svg><span><strong data-t="discover">Learn more</strong><small data-t="ideas">Explore new ideas and creative solutions</small></span></div>
+<div class="track" aria-hidden="true"></div>
+<div class="destination">
+ <a href="https://www.instagram.com/mohammeddala_ali/" target="_blank" rel="noopener noreferrer" aria-label="Instagram · @mohammeddala_ali"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span class="social">Instagram<small>@mohammeddala_ali</small></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ <a href="https://corefoldlabs.com/" target="_blank" rel="noopener noreferrer" aria-label="corefoldlabs.com"><img width="19" height="19" src="./mark.svg" alt="">corefoldlabs<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<button id="credits" data-t="source"></button>
+</footer>
+<dialog id="help"><form method="dialog"><button data-icon="close" data-label="close"></button></form><img src="mark.svg" width="40" alt=""><h2 data-t="title"></h2><p dir="ltr">corefoldlabs · by Mohammed Dala Ali</p><p data-t="intro"></p><p data-t="colors"></p><p data-t="hint"></p><p data-t="atlasHint"></p><p data-t="local"></p><a data-t="source" href="./credits/" target="_blank" rel="noopener"></a></dialog>
+<dialog id="voice"><h2 data-t="voiceTitle"></h2><p data-t="vinfo"></p><form method="dialog"><button data-t="type"></button><button id="listen" data-t="listen"></button></form></dialog>
+<script type="module" src="./atlas.js"></script>
+</body></html>

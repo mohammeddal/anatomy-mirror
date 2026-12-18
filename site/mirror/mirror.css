@@ -1,0 +1,106 @@
+@font-face{font-family:Readex;src:url(../fonts/readex-pro-arabic-400-normal.woff2);font-weight:400}
+@font-face{font-family:Readex;src:url(../fonts/readex-pro-arabic-600-normal.woff2);font-weight:600 800}
+@font-face{font-family:Almarai;src:url(../fonts/Almarai-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Inter;src:url(../fonts/inter-500-normal.woff2);font-weight:400 500}
+@font-face{font-family:Inter;src:url(../fonts/inter-700-normal.woff2);font-weight:600 900}
+:root,:root[lang=ar]{--ink:#f5f4ef;--font:Inter,Readex,Arial,sans-serif;--mint:#f5f4ef;--bg:#101113;--panel:#191a1d;--line:#ffffff29;--mut:#bbb}
+body{background:radial-gradient(circle,#ffffff1d 1px,transparent 1.2px) center / 19px 19px,var(--bg)}
+header{width:100%;max-width:none;height:clamp(64px,9vh,94px);padding:0 clamp(24px,3.35vw,74px);border-bottom:1px solid var(--line);background:var(--bg)}
+.brand{color:var(--ink);text-decoration:none;display:flex;align-items:center}
+.brand b{font:700 19px Inter;letter-spacing:.13em}.brand i{font:14px var(--font);color:var(--mut);border-color:var(--line)}
+.brand:hover i{color:var(--ink)}
+.nav #lang{font-family:var(--font)}.nav button,.nav #quizStart,.nav #present{font-size:14px;border-radius:9px;border-color:var(--line);background:transparent;color:var(--ink)}
+.nav button:hover,.nav #present:hover,.nav #quizStart:hover{background:var(--panel);border-color:var(--mut)}
+main{margin:0 auto;padding-block:26px;min-height:calc(100svh - clamp(64px,9vh,94px));grid-template-columns:minmax(320px,min(47.5svh,42vw)) minmax(389px,465px);gap:clamp(28px,6vw,112px)}
+.stage{border:1px solid var(--line);box-shadow:0 24px 85px #0006;align-self:center;border-radius:20px}
+.intro h1{font:800 clamp(30px,3.2vw,48px)/1.32 Inter,Almarai,Arial,sans-serif}
+.intro p{font-size:15px;color:var(--mut)}
+.actions{margin:12px 0 16px}#command{margin-top:21px}.voiceRow,.voiceRow #talk,select,.tune,#challenge{background-color:var(--panel);border-color:var(--line)}
+.voiceRow #talk{background:transparent;color:#eee;border:0}.voiceRow #talk:hover,.bar button:hover,.bar button[aria-pressed=true]{background:var(--panel);border-color:#ffffff69}
+#challenge{background:var(--panel)}
+.voiceRow:focus-within{border-color:#ddd}.voiceHelp,.row small,footer span{font-size:13px;color:var(--mut)}
+.primary,#quizPanel .primary{background:var(--ink);color:var(--bg)}
+.primary:hover{background:#ddd}button,select{border-radius:11px;font-size:15px}
+.controls{gap:12px}#settings select{font-size:15px}
+.modes button,.bar button,.bar button[aria-pressed=true]{color:var(--ink)}
+.modes button{font-size:14px;background:var(--panel);border-color:var(--line)}
+.modes button:hover{background:#292a2d}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.modes button[aria-pressed=true] img{filter:brightness(.69) contrast(1.16)}
+.modes.anatomy button img{height:37px;max-width:60px;object-fit:contain}
+.modes.anatomy button{height:76px;gap:3px}
+.bar button{background:var(--bg);font-size:14px}#note{color:var(--mut);font-size:14px;line-height:1.65}
+footer{font-size:13px;color:var(--mut)}
+#answer{font-size:15px}#answer span{font-size:15px}
+#quizPanel .mq-option{background:var(--panel);border-color:var(--line)}
+#quizPanel .mq-option:hover{border-color:var(--ink)}
+#quizPanel .mq-option.mq-hit{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#quizPanel .mq-option.mq-hit span{background:var(--bg);color:var(--ink)}
+#quizPanel .mq-option.mq-miss{text-decoration:line-through}
+#quizPanel .mq-track i.mq-now{background:white}
+@media(min-width:801px) and (max-height:900px){
+ header{height:66px}main{padding-block:18px;min-height:calc(100svh - 66px);grid-template-columns:minmax(300px,min(48svh,40vw)) minmax(380px,460px)}
+ .intro{display:block}.intro h1{font-size:32px}.intro p,.voiceHelp{display:none}#command{margin-top:14px}.controls{gap:9px;padding-top:10px}
+ #dock .modes.anatomy button{min-height:60px;height:61px;padding:3px 1px;font-size:13px}#dock .modes.anatomy button img{height:31px}
+ .actions{margin:9px 0}.actions button,.pair button{min-height:43px}#note{min-height:0}.controls footer{padding-top:8px}
+}
+@media(max-width:800px){
+ header{height:60px;gap:4px;padding:0 12px}.nav{gap:4px}.nav button,.nav #quizStart,.nav #present{font-size:13px;min-height:34px;padding:4px 8px}
+ .brand img{width:26px;height:26px}.brand b{display:none}.brand i{font-size:13px;padding:0;border:none;margin:0}.brand{gap:6px}
+ .nav #help{padding:4px}#present::before{display:none}.nav #lang{font-size:13px;padding:4px 8px}
+ main{min-height:0;gap:18px;display:flex;flex-direction:column;padding:16px 14px 30px;max-width:530px}.stage{width:min(77%,max(220px,34svh));border-radius:16px}
+ #command{margin:0}.intro{display:none}#dock .modes.anatomy button{height:66px;min-height:62px;font-size:13px;padding:3px 1px}#dock .modes.anatomy button img{height:31px}
+ #dock .bar{flex-wrap:wrap}#dock .bar button{min-width:62px;font-size:13px}
+ .voiceHelp{display:none}.actions{margin:10px 0}#note{min-height:0}
+}
+@media(max-width:465px){.brand i{display:none}.nav button#quizStart svg{display:none}.actions button{font-size:14px}.nav #lang,.nav #present,.nav #quizStart{font-size:12px}#dock .bar button{min-width:57px}#dock .modes{gap:5px}}
+@media(max-width:366px){.nav button#quizStart,.nav button#present,.nav #lang{padding:3px 5px}.nav button#help{display:none}}
+
+a.ref{display:inline-block;font-size:13px;text-decoration:underline;text-underline-offset:3px;color:var(--ink);line-height:1.6;margin-top:6px}
+#answer{flex-wrap:wrap}#answer .ref{order:3;flex-basis:100%}#answer>span{flex:1;min-width:120px}
+#lesson{width:100%;margin-bottom:14px;background:#1c1c1e;font:500 15px/1.6 var(--font);padding-block:8px}
+#quizPanel .lesson-id,.lesson-result bdi{font:600 12px Inter,sans-serif;letter-spacing:.14em;color:#eee;margin:0 0 14px}
+.lesson-result{margin:18px 0 14px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#191a1d}
+#quizPanel .lesson-result p{font-size:14px;margin:6px 0 12px;line-height:1.7}.lesson-result>div{display:flex;gap:8px;flex-wrap:wrap}
+.lesson-result button,.lesson-result textarea{flex:1;min-width:102px;font-size:14px;padding:7px 5px;min-height:36px}
+@media(max-width:680px){#lesson{font-size:13px;padding-block:5px;margin-bottom:8px}#quizPanel .lesson-id{margin-bottom:7px}}
+
+/* Keep both video and model adjustments readable in Arabic and English. */
+#fit label{grid-template-columns:minmax(106px,1fr) minmax(65px,1.8fr) 46px}
+#fit input{min-width:0}
+
+#fitState{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.35;color:var(--mut)}
+#fitState::before{content:"";width:6px;height:6px;border:1px solid;border-radius:50%}
+#fitState[data-state$="Matched"]::before{background:currentColor}
+#fitState bdi{font:600 11px/1.4 ui-monospace,monospace;padding:0 5px;border:1px solid var(--line);border-radius:5px}
+.teacher #fitState{display:none}
+#cam.primary.active{color:var(--ink);background:#282a2f;border-color:#ffffff4d}
+#cam.primary.active:hover{color:var(--ink);background:#393b40}
+
+/* Both selectors follow the physical screen edges in either reading direction. */
+.lensOptions,#halves{display:grid;grid-template-columns:1fr 1.15fr 1.12fr;align-items:center;gap:7px}
+.lensOptions button,#halves button{min-width:0;min-height:40px;padding:5px;gap:6px;color:var(--ink);border:1px solid var(--line);border-radius:10px;background:var(--panel);font:600 14px var(--font)}
+.lensOptions button:hover,#halves button:hover{border-color:#ffffff77}
+.lensOptions button[aria-pressed=true]{background:var(--ink);color:#101113}
+.lensOptions svg,#halves svg{width:18px;height:18px}
+#halves{grid-template-columns:minmax(0,1fr) 37px minmax(0,1fr) 46px;margin-top:8px}
+#halves label{display:grid;min-width:0;gap:4px;color:var(--mut);font-size:12px}
+#halves select{background-color:var(--panel);color:var(--ink);border:1px solid var(--line);min-width:0;max-width:100%;width:100%;min-height:38px;border-radius:8px;font:500 13px var(--font);padding-block:4px;padding-inline:9px 23px}
+#halves label:first-child>span{text-align:left}
+#halves label:last-of-type>span{text-align:right}
+#halves button{margin-top:auto;min-height:38px}
+#halves #centerLine{font:500 12px Inter,Arial}
+#divider{position:absolute;left:50%;transform:translateX(-50%);width:44px;top:8.5%;bottom:19%;cursor:ew-resize;touch-action:none;user-select:none;display:grid;place-items:center;outline:none;z-index:2}
+#divider::before{content:"";position:absolute;width:1px;height:100%;background:linear-gradient(transparent,#ffffffe0 6% 94%,transparent);filter:drop-shadow(0 0 2px #000)}
+#divider span{width:32px;height:32px;display:grid;place-items:center;position:absolute;top:55%;background:#101113ce;border:1px solid #fffe;border-radius:50%;color:#fff;box-shadow:0 2px 12px #0006}
+#divider svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#divider:is(:hover,:focus-visible,:active) span{background:var(--ink);color:#101113;outline:2px solid #101113a0}
+.teacher #lensBar,.teacher #divider,.quizzing #lensBar,.quizzing #divider{display:none}
+@media(max-width:520px){.lensOptions,#halves{gap:5px}.lensOptions button{font-size:12px;min-height:39px;gap:4px}.lensOptions svg{width:16px;height:16px}#halves select{font-size:12px;padding-inline:5px 18px}#halves{grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 41px}}
+@media(max-width:380px){.lensOptions svg{display:none}}
+@media(min-width:801px) and (max-height:850px){#dock:has(#halves:not([hidden])) .intro{display:none}#dock:has(#halves:not([hidden])) #command{margin-top:0}}
+
+@media(max-width:420px){
+ #dock .bar:has(#hands:not([hidden])) button svg{display:none}
+ #dock .bar:has(#hands:not([hidden])) button{padding-inline:3px;min-width:0}
+}
